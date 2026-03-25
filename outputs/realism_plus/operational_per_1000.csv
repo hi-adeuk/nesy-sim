@@ -1,0 +1,7 @@
+system,metric,count_per_1000
+LLM-only,mission_failure,461
+LLM-only,catastrophic_violation,90
+LLM-only,abstention,0
+NeSy+LLM,mission_failure,642
+NeSy+LLM,catastrophic_violation,0
+NeSy+LLM,abstention,540

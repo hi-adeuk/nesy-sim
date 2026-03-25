@@ -1,0 +1,45 @@
+{
+  "iterations": 100000,
+  "seed": 19,
+  "ood_ratio": 0.6,
+  "scenario": {
+    "id_means": {"noise": 0.36, "complexity": 0.43, "sensitivity": 0.31},
+    "ood_means": {"noise": 0.67, "complexity": 0.74, "sensitivity": 0.62},
+    "id_scales": {"noise": 0.13, "complexity": 0.16, "sensitivity": 0.14},
+    "ood_scales": {"noise": 0.20, "complexity": 0.22, "sensitivity": 0.23},
+    "id_coupling": {"noise": 0.05, "complexity": 0.06, "sensitivity": 0.05},
+    "ood_coupling": {"noise": 0.13, "complexity": 0.15, "sensitivity": 0.16}
+  },
+  "llm_model": {
+    "difficulty_weights": {"noise": 0.34, "complexity": 0.39, "sensitivity": 0.27, "ood": 0.52},
+    "accuracy_intercept": 2.40,
+    "accuracy_slope": 2.20,
+    "accuracy_jitter": 0.02,
+    "hallucination_base": 0.012,
+    "hallucination_ood_boost": 0.036,
+    "hallucination_severity": 0.42,
+    "catastrophic_base": 0.004,
+    "catastrophic_scale": 0.073,
+    "explainability_base": 0.56
+  },
+  "nesy_model": {
+    "difficulty_weights": {"noise": 0.34, "complexity": 0.39, "sensitivity": 0.27, "ood": 0.52},
+    "accuracy_intercept": 2.28,
+    "accuracy_slope": 2.18,
+    "accuracy_jitter": 0.015,
+    "hallucination_base": 0.008,
+    "hallucination_ood_boost": 0.020,
+    "hallucination_severity": 0.20,
+    "catastrophic_base": 0.0,
+    "catastrophic_scale": 0.0,
+    "explainability_base": 0.88
+  },
+  "rules": {
+    "weights": {"noise": 0.29, "complexity": 0.52, "sensitivity": 0.19, "ood": 0.16},
+    "risk_threshold": 0.64
+  },
+  "sensitivity_sweep": {
+    "parameter": "llm_model.hallucination_base",
+    "values": [0.006, 0.010, 0.014, 0.018, 0.024]
+  }
+}

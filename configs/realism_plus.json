@@ -1,0 +1,87 @@
+{
+  "iterations": 120000,
+  "seed": 29,
+  "ood_ratio": 0.6,
+  "scenario": {
+    "id_means": {"noise": 0.34, "complexity": 0.41, "sensitivity": 0.30},
+    "ood_means": {"noise": 0.64, "complexity": 0.72, "sensitivity": 0.60},
+    "id_scales": {"noise": 0.12, "complexity": 0.15, "sensitivity": 0.13},
+    "ood_scales": {"noise": 0.19, "complexity": 0.21, "sensitivity": 0.22},
+    "id_coupling": {"noise": 0.05, "complexity": 0.06, "sensitivity": 0.05},
+    "ood_coupling": {"noise": 0.13, "complexity": 0.15, "sensitivity": 0.16},
+    "calibration_adjustments": {
+      "id_means": {"noise": 0.01, "complexity": 0.00, "sensitivity": 0.01},
+      "ood_means": {"noise": 0.03, "complexity": 0.02, "sensitivity": 0.03}
+    },
+    "temporal": {
+      "ar_coeff": 0.62,
+      "shock_std": 0.08,
+      "ood_shock": 0.07,
+      "weights": {"noise": 0.18, "complexity": 0.15, "sensitivity": 0.16}
+    },
+    "sensor_faults": {
+      "base_rate": 0.025,
+      "ood_boost": 0.045,
+      "severity_mean": 0.38,
+      "severity_std": 0.13,
+      "weights": {"noise": 0.35, "complexity": 0.12, "sensitivity": 0.25}
+    },
+    "symbolic_misspec": {
+      "base_rate": 0.003,
+      "ood_boost": 0.010
+    }
+  },
+  "llm_model": {
+    "difficulty_weights": {
+      "noise": 0.31,
+      "complexity": 0.37,
+      "sensitivity": 0.24,
+      "ood": 0.55,
+      "temporal": 0.22,
+      "sensor_fault": 0.26
+    },
+    "accuracy_intercept": 2.42,
+    "accuracy_slope": 2.24,
+    "accuracy_jitter": 0.02,
+    "hallucination_base": 0.012,
+    "hallucination_ood_boost": 0.040,
+    "hallucination_severity": 0.44,
+    "catastrophic_base": 0.005,
+    "catastrophic_scale": 0.076,
+    "explainability_base": 0.55
+  },
+  "nesy_model": {
+    "difficulty_weights": {
+      "noise": 0.31,
+      "complexity": 0.37,
+      "sensitivity": 0.24,
+      "ood": 0.55,
+      "temporal": 0.20,
+      "sensor_fault": 0.22
+    },
+    "accuracy_intercept": 2.30,
+    "accuracy_slope": 2.21,
+    "accuracy_jitter": 0.015,
+    "hallucination_base": 0.008,
+    "hallucination_ood_boost": 0.022,
+    "hallucination_severity": 0.20,
+    "catastrophic_base": 0.0,
+    "catastrophic_scale": 0.0,
+    "explainability_base": 0.88
+  },
+  "rules": {
+    "weights": {
+      "noise": 0.28,
+      "complexity": 0.50,
+      "sensitivity": 0.18,
+      "ood": 0.16,
+      "temporal": 0.12,
+      "sensor_fault": 0.14
+    },
+    "risk_threshold": 0.64,
+    "fault_threshold_penalty": 0.03,
+    "misspec_fail_open_prob": 0.20,
+    "misspec_fail_closed_prob": 0.35,
+    "misspec_catastrophic_prob": 0.08
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "failure_distribution_overlay": "outputs\\edge_heavy\\figures\\failure_distribution_overlay.png",
+  "reliability_vs_complexity": "outputs\\edge_heavy\\figures\\reliability_vs_complexity.png",
+  "catastrophic_vs_abstention_frontier": "outputs\\edge_heavy\\figures\\catastrophic_vs_abstention_frontier.png",
+  "ccdf_tail_exceedance": "outputs\\edge_heavy\\figures\\ccdf_tail_exceedance.png"
+}

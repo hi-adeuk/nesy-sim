@@ -1,0 +1,4 @@
+system,metric,count_per_1000
+NeSy+LLM (Mitigated),mission_failure,596
+NeSy+LLM (Mitigated),catastrophic_violation,0
+NeSy+LLM (Mitigated),abstention,563

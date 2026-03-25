@@ -1,0 +1,9 @@
+system,metric,value
+llm,var_0.95,0.87829954
+llm,cvar_0.95,0.93994472
+llm,var_0.99,0.97669866
+llm,cvar_0.99,0.98835856
+nesy,var_0.95,0.36202145
+nesy,cvar_0.95,0.37054468
+nesy,var_0.99,0.37469777
+nesy,cvar_0.99,0.38763344

@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.1.0",
+  "n": 120000,
+  "systems": {
+    "llm": {
+      "mission_failure": {
+        "rate": 0.4613333333333333,
+        "ci_low": 0.4585140717715305,
+        "ci_high": 0.4641550705136611
+      },
+      "catastrophic_violation": {
+        "rate": 0.0874,
+        "ci_low": 0.08581523585042897,
+        "ci_high": 0.08901118070655567
+      },
+      "abstention": {
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.201230851263015e-05
+      },
+      "tactical_accuracy": {
+        "rate": 0.5386666666666666,
+        "ci_low": 0.5358449294863388,
+        "ci_high": 0.5414859282284694
+      },
+      "explainability_mean": 0.3213032366202418,
+      "cvar_99": 0.9880782992175668
+    },
+    "nesy": {
+      "mission_failure": {
+        "rate": 0.6434416666666667,
+        "ci_low": 0.6407270141440683,
+        "ci_high": 0.6461471353914913
+      },
+      "catastrophic_violation": {
+        "rate": 0.000225,
+        "ci_low": 0.0001546443613315206,
+        "ci_high": 0.00032735354164227883
+      },
+      "abstention": {
+        "rate": 0.5411666666666667,
+        "ci_low": 0.5383459822695017,
+        "ci_high": 0.5439847153837641
+      },
+      "tactical_accuracy": {
+        "rate": 0.3565583333333333,
+        "ci_low": 0.3538528646085088,
+        "ci_high": 0.35927298585593165
+      },
+      "explainability_mean": 0.8390660645524565,
+      "cvar_99": 0.3962700422312274
+    },
+    "nesy_mitigated": {
+      "mission_failure": {
+        "rate": 0.5960666666666666,
+        "ci_low": 0.5932873256484372,
+        "ci_high": 0.5988398570533537
+      },
+      "catastrophic_violation": {
+        "rate": 5e-05,
+        "ci_low": 2.291533071793186e-05,
+        "ci_high": 0.00010909377656384702
+      },
+      "abstention": {
+        "rate": 0.5630166666666667,
+        "ci_low": 0.5602082357904382,
+        "ci_high": 0.5658210629249457
+      },
+      "tactical_accuracy": {
+        "rate": 0.4039333333333333,
+        "ci_low": 0.4011601429466461,
+        "ci_high": 0.4067126743515627
+      },
+      "explainability_mean": 0.8976145424521397,
+      "cvar_99": 0.32099201671776134
+    },
+    "llm_guarded": {
+      "mission_failure": {
+        "rate": 0.6581,
+        "ci_low": 0.6554111103266076,
+        "ci_high": 0.6607787673814407
+      },
+      "catastrophic_violation": {
+        "rate": 0.025116666666666666,
+        "ci_low": 0.024246386582496268,
+        "ci_high": 0.026017350974385407
+      },
+      "abstention": {
+        "rate": 0.5256916666666667,
+        "ci_low": 0.5228656101197893,
+        "ci_high": 0.5285160783144249
+      },
+      "tactical_accuracy": {
+        "rate": 0.3419,
+        "ci_low": 0.33922123261855935,
+        "ci_high": 0.34458888967339235
+      },
+      "explainability_mean": 0.5646860971151255,
+      "cvar_99": 0.9129205313630083
+    }
+  },
+  "deltas": {
+    "mitigated_vs_nesy_catastrophic": -0.000175,
+    "mitigated_vs_nesy_mission_failure": -0.047375000000000056,
+    "mitigated_vs_nesy_abstention": 0.021850000000000036,
+    "mitigated_vs_llm_catastrophic": -0.08735000000000001,
+    "llm_guarded_vs_llm_catastrophic": -0.06228333333333334,
+    "llm_guarded_vs_nesy_catastrophic": 0.024891666666666666,
+    "mitigated_vs_llm_guarded_catastrophic": -0.025066666666666664
+  }
+}

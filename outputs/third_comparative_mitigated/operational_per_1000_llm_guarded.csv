@@ -1,0 +1,4 @@
+system,metric,count_per_1000
+LLM+LLM-Guard,mission_failure,658
+LLM+LLM-Guard,catastrophic_violation,25
+LLM+LLM-Guard,abstention,526

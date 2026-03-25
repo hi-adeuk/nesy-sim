@@ -1,0 +1,6 @@
+parameter,value,llm_mission_failure,llm_catastrophic,nesy_mission_failure,nesy_catastrophic,nesy_abstention
+llm_model.hallucination_base,0.006,0.43919,0.07925,0.62981,0.0,0.51942
+llm_model.hallucination_base,0.01,0.44257,0.07977,0.62888,0.0,0.51791
+llm_model.hallucination_base,0.014,0.4439,0.08305,0.62943,0.0,0.52001
+llm_model.hallucination_base,0.018,0.44646,0.08426,0.63233,0.0,0.52213
+llm_model.hallucination_base,0.024,0.44286,0.08625,0.62795,0.0,0.51662

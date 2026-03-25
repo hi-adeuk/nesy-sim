@@ -1,0 +1,6 @@
+{
+  "failure_distribution_overlay": "outputs\\sensitivity_sweep\\figures\\failure_distribution_overlay.png",
+  "reliability_vs_complexity": "outputs\\sensitivity_sweep\\figures\\reliability_vs_complexity.png",
+  "catastrophic_vs_abstention_frontier": "outputs\\sensitivity_sweep\\figures\\catastrophic_vs_abstention_frontier.png",
+  "ccdf_tail_exceedance": "outputs\\sensitivity_sweep\\figures\\ccdf_tail_exceedance.png"
+}

@@ -1,0 +1,6 @@
+{
+  "fig1_catastrophic_logbar": "outputs\\paper_figures\\fig1_catastrophic_logbar.png",
+  "fig2_cvar99_bar": "outputs\\paper_figures\\fig2_cvar99_bar.png",
+  "fig3_catastrophic_abstention_frontier": "outputs\\paper_figures\\fig3_catastrophic_abstention_frontier.png",
+  "fig4_mission_accuracy_trade": "outputs\\paper_figures\\fig4_mission_accuracy_trade.png"
+}

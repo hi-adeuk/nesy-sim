@@ -1,0 +1,19 @@
+table_id,system,metric,value,unit,source_file,notes
+operational_per_1000,LLM-only,mission_failure,461,count_per_1000,outputs/realism_plus/operational_per_1000.csv,rounded from simulation summary
+operational_per_1000,LLM-only,catastrophic_violation,90,count_per_1000,outputs/realism_plus/operational_per_1000.csv,rounded from simulation summary
+operational_per_1000,LLM-only,abstention,0,count_per_1000,outputs/realism_plus/operational_per_1000.csv,near-zero abstention behavior
+operational_per_1000,NeSy+LLM,mission_failure,642,count_per_1000,outputs/realism_plus/operational_per_1000.csv,includes abstention-driven failures
+operational_per_1000,NeSy+LLM,catastrophic_violation,0,count_per_1000,outputs/realism_plus/operational_per_1000.csv,rounded; precise rate in metrics report
+operational_per_1000,NeSy+LLM,abstention,540,count_per_1000,outputs/realism_plus/operational_per_1000.csv,drives escalation workload
+tail_quantiles,llm,var_0.95,0.88756168,loss_score,outputs/realism_plus/tail_quantiles.csv,
+tail_quantiles,llm,cvar_0.95,0.94373807,loss_score,outputs/realism_plus/tail_quantiles.csv,
+tail_quantiles,llm,var_0.99,0.97792207,loss_score,outputs/realism_plus/tail_quantiles.csv,
+tail_quantiles,llm,cvar_0.99,0.98878911,loss_score,outputs/realism_plus/tail_quantiles.csv,
+tail_quantiles,nesy,var_0.95,0.36206687,loss_score,outputs/realism_plus/tail_quantiles.csv,
+tail_quantiles,nesy,cvar_0.95,0.37255345,loss_score,outputs/realism_plus/tail_quantiles.csv,
+tail_quantiles,nesy,var_0.99,0.37198340,loss_score,outputs/realism_plus/tail_quantiles.csv,
+tail_quantiles,nesy,cvar_0.99,0.39833565,loss_score,outputs/realism_plus/tail_quantiles.csv,
+metrics_precision,LLM-only,catastrophic_violation_rate,0.0896416667,probability,outputs/realism_plus/metrics_report.json,used to avoid per-1000 rounding loss
+metrics_precision,NeSy+LLM,catastrophic_violation_rate,0.0003166667,probability,outputs/realism_plus/metrics_report.json,approximately 0.3167 per 1000
+metrics_precision,LLM-only,mission_failure_rate,0.4606,probability,outputs/realism_plus/metrics_report.json,
+metrics_precision,NeSy+LLM,mission_failure_rate,0.6423416667,probability,outputs/realism_plus/metrics_report.json,
